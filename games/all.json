@@ -2,8 +2,15 @@
   {
     "id": "hyprism",
     "name": "HyPrism",
-    "description": "A launcher for Hytale with mod mangment and more.",
+    "description": "A launcher for Hytale with mod mangment and more. Simple.",
     "icon": "https://jxoj.github.io/Nexus-Games/HyPrism/logo.svg",
     "downloadUrl": "https://jxoj.github.io/Nexus-Games/HyPrism/HyPrism.zip"
+  },
+    {
+    "id": "hytalef2p",
+    "name": "Hytale F2P",
+    "description": "A launcher for Hytale with mod mangment and multiplayer.",
+    "icon": "https://jxoj.github.io/Nexus-Games/hytalef2p/icon.png.",
+    "downloadUrl": "https://jxoj.github.io/Nexus-Games/hytalef2p/main.zip"
   }
 ]
